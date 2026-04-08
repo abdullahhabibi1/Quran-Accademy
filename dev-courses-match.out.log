@@ -1,0 +1,21 @@
+
+> tehfeem-ul-quran-academy@0.1.0 dev
+> next dev --port 0 --hostname 0.0.0.0 --port 3000
+
+▲ Next.js 16.2.2 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://0.0.0.0:3000
+✓ Ready in 513ms
+Creating turbopack project {
+  dir: 'D:\\Tehfeem UL Quran accedmy\\tehfeem-ul-quran-academy',
+  testMode: true
+}
+
+○ Compiling /courses ...
+ GET /courses 200 in 5.5s (next.js: 4.9s, application-code: 603ms)
+ GET /courses 200 in 139ms (next.js: 6ms, application-code: 133ms)
+ GET / 200 in 1146ms (next.js: 884ms, application-code: 262ms)
+ GET /about 200 in 673ms (next.js: 617ms, application-code: 56ms)
+ GET /courses 200 in 50ms (next.js: 5ms, application-code: 45ms)
+ GET /about 200 in 35ms (next.js: 4ms, application-code: 31ms)
+ GET /courses 200 in 54ms (next.js: 3ms, application-code: 50ms)

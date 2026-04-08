@@ -1,0 +1,8 @@
+⨯ Another next dev server is already running.
+
+- Local:        http://localhost:50760
+- PID:          11284
+- Dir:          D:\Tehfeem UL Quran accedmy\tehfeem-ul-quran-academy
+- Log:          .next\dev\logs\next-development.log
+
+Run taskkill /PID 11284 /F to stop it.
